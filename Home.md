@@ -1,4 +1,4 @@
-#JavaScript Volume 1
+# JavaScript Volume 1
 ## Overview
 - Primarily works on client side (doesnt need a server to run)
 - Designed as a scripting language (language used to communicate with an existing application) actually fully featured language
@@ -12,7 +12,7 @@ Used to create entire apps (angular js)
 
 See parallax.js (cool visual background effects)
 
-##Writing First Java
+## Writing First Java
 ```js
 alert("Hello World!"); //if not in quotation it will see it like a command, ; shows a complete command
 confirm("I love ballbags!"); // reads commands as we add them, this confirm has a cancel
@@ -20,7 +20,7 @@ prompt("Do you want to learn about goblins?"); // this allows you to add message
 // spaces add to the file size making it run slower
 ```
 
-##Operators
+## Operators
 operators performs calculations. Allows yo to use js with logic
 COMMON OPERATORS
 `+`	Addition. Returns the sum of two numbers, if they are both numbers. When adding two values that are not numbers, it concatenates, or combines, the two values into a string.
@@ -34,9 +34,9 @@ COMMON OPERATORS
 `<`	Checks to see if the first value is less than the second value. Returns true or false.
 
 BIDMAS is in effect here too
-MAths get important when we combine it with other things that we fo in javascript
+`Maths.get` important when we combine it with other things that we fo in javascript
 
-##The Web Console
+## The Web Console
 Common way to view the results of an expression is through the console
 Echo what we put in the parenthesis
 Cosnole will also tell us what line it occures on whoch is really useful for debugging
@@ -50,14 +50,14 @@ console.error("error");// This is what an error on the console looks like
 ```
 console.log is important to include so we can debug our code
 
-##Primitive Data Types (basic buidling blocks)
+## Primitive Data Types (basic buidling blocks)
 There are several types of data used in JavaScript that serve as the basic building blocks of every program. These are called primitive data types and consist of the following types:
 
-String (sequence of characters inside quotation marks)
-Number 
-Boolean
-Null*  a value that does not exist 
-Undefined*  a value that it doesnt identify
+* String (sequence of characters inside quotation marks)
+* Number 
+* Boolean
+* Null: a value that does not exist 
+* Undefined: a value that it doesnt identify
 * These data types are weird.
 
 Any expression in JavaScript will return a value (e.g. 2 + 2 returns 4), and that value will have a type. For example, the result of 2 + 2 is 4 and 4's data type is a number. If you add 2 + "2", the result is "22", and "22" is a string.
@@ -77,7 +77,7 @@ console.log(typeof(10 < 2));// will show in the console as true
 ```
 
 
-##Variables
+## Variables
 Variables allow us to store a reference to a value to be referred to later or "remembered." When we create a new variable, we are declaring it, which means our code now recognizes it as a "thing." Variables are created using the `var` keyword. Variable names cannot start with a number, contain spaces, or use a word that is already reserved for something else. It also cannot use any punctuation expect "_" or "$".
 
 a + b wont show as anything (undefined) 
@@ -102,8 +102,7 @@ Naming variables:
 - no punctuation except _ or $
 - want our name to mean something (after coming back to it or sharing it, make it understandable)
 
-##Using Variables
-
+## Using Variables
 
 ```js
 var myfavouriteshittype = "grainy floaters";
