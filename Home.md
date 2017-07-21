@@ -23,15 +23,15 @@ prompt("Do you want to learn about goblins?"); // this allows you to add message
 ## Operators
 operators performs calculations. Allows yo to use js with logic
 COMMON OPERATORS
-`+`	Addition. Returns the sum of two numbers, if they are both numbers. When adding two values that are not numbers, it concatenates, or combines, the two values into a string.
-`-`	Subtraction. Returns the result of the first number, minus the second. Can also be used to indicate a negative value.
-`*`	Multiplication. Returns the result of two values multiplied together.
-`/`	Division. Returns the result of the first value divided by the second value.
-`%`	Modulo. Returns the remainder of the first value divided by the second.
-`--`	Subtracts one from a value.
-`++`	Adds one to a value.
-`>`	Checks to see if the first value is greater than the second value. Returns true or false.
-`<`	Checks to see if the first value is less than the second value. Returns true or false.
+* `+`	Addition. Returns the sum of two numbers, if they are both numbers. When adding two values that are not numbers, it concatenates, or combines, the two values into a string.
+* `-`	Subtraction. Returns the result of the first number, minus the second. Can also be used to indicate a negative value.
+* `*`	Multiplication. Returns the result of two values multiplied together.
+* `/`	Division. Returns the result of the first value divided by the second value.
+* `%`	Modulo. Returns the remainder of the first value divided by the second.
+* `--`	Subtracts one from a value.
+* `++`	Adds one to a value.
+* `>`	Checks to see if the first value is greater than the second value. Returns true or false.
+* `<`	Checks to see if the first value is less than the second value. Returns true or false.
 
 BIDMAS is in effect here too
 `Maths.get` important when we combine it with other things that we fo in javascript
