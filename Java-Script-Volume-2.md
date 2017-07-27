@@ -1,4 +1,3 @@
-#JavaScript Volume 2
 ## Switch Statements
 Switching Things Up
 
